@@ -34,3 +34,7 @@
 	path = packages/dididecks-player
 	url = https://github.com/lossless-group/dididecks-player.git
 	branch = development
+[submodule "context-v/agent-skills/skill-packs/dididecks"]
+	path = context-v/agent-skills/skill-packs/dididecks
+	url = https://github.com/lossless-group/dididecks-skills-pack.git
+	branch = main

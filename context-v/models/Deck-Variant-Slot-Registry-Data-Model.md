@@ -250,4 +250,4 @@ This may or may not be what your collaborator wants. Two paths:
 - [`Slide-Audit-Registry-Data-Model.md`](./Slide-Audit-Registry-Data-Model.md) — the per-slot per-surface rating layer that hangs off Slot rows
 - `apps/deck-shell/src/registry-loader.ts` — the canonical evaluator
 - `apps/deck-shell/src/types/index.ts` — the canonical type declarations
-- `context-v/agent-skills/deck-iteration-workflow/SKILL.md` — the variant-iteration workflow that drives variant creation
+- `context-v/agent-skills/skill-packs/dididecks/skills/deck-iteration-workflow/SKILL.md` — the variant-iteration workflow that drives variant creation

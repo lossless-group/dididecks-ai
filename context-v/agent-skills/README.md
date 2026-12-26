@@ -8,13 +8,13 @@ This directory is the **shared snapshot** of the agent skills that load during w
 
 1. **Keep your local skills current with this directory.** Periodically diff your `~/.claude/skills/<skill-name>/` (or your equivalent) against the matching `context-v/agent-skills/<skill-name>/` here. If the version here is newer or different, refresh your local copy. This is how a collaborator joining the repo gets to the same baseline the rest of the team works against.
 
-2. **If you iterate on or author a new skill, push it back to this directory.** Edit your local copy, validate it works in your agent, then copy the updated `SKILL.md` (and any helper files) back into `context-v/agent-skills/<skill-name>/` here and commit. Even if your local management system is the source of truth for *you*, the repo copy is the source of truth for the *team*.
+2. **If you iterate on or author a new skill, push it back.** A deck skill goes in the pack (below), never in a copy here. For the others, edit your local copy, validate it works in your agent, then copy the updated `SKILL.md` (and any helper files) back into `context-v/agent-skills/<skill-name>/` here and commit. Even if your local management system is the source of truth for *you*, the repo copy is the source of truth for the *team*.
 
 > Each collaborator will have their own system for managing agent-skills on their machine. Collaborators should make sure their skills are current with `dididecks-ai`'s agent-skills in `context-v`. Alternately, if they iterate on or create agent-skills, they should update them in the `dididecks-ai` repo as best they can.
 
 ## What's in here (as of authoring)
 
-Sixteen skills, picked for their direct load-bearing relevance to dididecks-ai work. The set divides roughly:
+The DidiDecks skill pack, plus snapshots of other Lossless skills picked for their direct load-bearing relevance to dididecks-ai work. The set divides roughly:
 
 ### Tree + process discipline (always relevant)
 
@@ -27,7 +27,13 @@ Sixteen skills, picked for their direct load-bearing relevance to dididecks-ai w
 | `git-conventions` | Commit message format (action verbs, effort groupings, paragraph-spaced bodies, "Also included" riders) |
 | `study-repos-first` | The "pin upstream code before designing" discipline for studies-driven decisions |
 
-### Deck-building (domain-specific to dididecks-ai)
+### The DidiDecks skill pack
+
+[`skill-packs/dididecks/`](./skill-packs/dididecks/) is a submodule of
+[`dididecks-skills-pack`](https://github.com/lossless-group/dididecks-skills-pack), the one
+place these four skills are edited. Commit inside it, push, then bump the
+pointer here and in `lossless-agent-skills`. If the folder is empty, run
+`git submodule update --init context-v/agent-skills/skill-packs/dididecks`.
 
 | Skill | What it does |
 |---|---|
@@ -35,6 +41,11 @@ Sixteen skills, picked for their direct load-bearing relevance to dididecks-ai w
 | `remake-deck` | **Entry point for the remake pipeline.** `/remake-deck <Company> <client-site> <source-deck>` turns a source deck into N clean-room design variants that play in the Scroll-UI shell. Thin: runs `context-v/plans/Remake-Source-Deck-into-Design-Variants.md` as orchestrator, with a sequential fallback for chats without subagents. Claude Code users in this repo also get it as `.claude/commands/remake-deck.md` with no setup. |
 | `deck-iteration-workflow` | The phased workflow: single-page narrative → individual slides → componentization → features → full deck → advanced interactivity |
 | `slide-target` | Load the full working context for ONE slide (deck/variant/slot) — section file, slot registry, narrative slot, rank status, live URLs, design tokens — and scope work to it. First of the `slide-*` family (target → improve → rank → decompose); the agent-side "context broker" for slide-by-slide iteration. |
+
+### Design system (snapshots)
+
+| Skill | What it does |
+|---|---|
 | `maintain-design-md` | How a per-client `DESIGN.md` is authored (Google Stitch spec + Lossless extensions); the three-mode invariant |
 | `theme-system` | Two-tier token architecture (named `__` + semantic kebab), three-mode contract (light/dark/vibrant), `--fx-*` effect dials |
 

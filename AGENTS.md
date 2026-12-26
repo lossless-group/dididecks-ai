@@ -82,16 +82,22 @@ as filtered images.
 - `/slide-target <deck> <variant> <slot>`: scope work to one slide.
 - `README.md` → "Commands" lists every command. To add one: procedure in
   `context-v/` first, a thin `.claude/commands/<name>.md`, a mirror skill in
-  `context-v/agent-skills/<name>/`, and a README row.
+  the DidiDecks skill pack (`skills/<name>/`), and a README row.
 
 Load these skills here: `deck-iteration-workflow`, `remake-deck`,
 `setup-new-dddecks-workspace` (new client), `astro-knots`, `theme-system`,
 `pseudomonorepos`, `context-vigilance`, `changelog-conventions`,
 `git-conventions`, `maintain-splash-pages` (under `splash/`).
 
-`context-v/agent-skills/` is a checked-in **snapshot** for collaborators;
-agents load skills from their own install location. Keep the snapshot current
-with what you use, and push skill changes back to it.
+The first three are the **DidiDecks skill pack**, a submodule at
+`context-v/agent-skills/skill-packs/dididecks/`, with `slide-target`. Edit them
+only there: commit in the pack, push, then bump the pointer here and in
+`lossless-agent-skills`.
+
+The rest of `context-v/agent-skills/` is a checked-in **snapshot** for
+collaborators; agents load skills from their own install location. Those skills
+are owned by `lossless-agent-skills` and its Astro Knots pack, so change them
+there first.
 
 ***
 
