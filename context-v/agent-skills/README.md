@@ -44,7 +44,7 @@ pointer here and in `lossless-agent-skills`. If the folder is empty, run
 | `convert-images-to-pdf` | Folder of deck screenshots → one small, legible PDF, pages in capture order |
 | `slim-file-sizes` | Shrink founders' decks, PDFs, video and images, one file at a time, checked before the original goes |
 | `crawl-fetch-ingest` | Crawl a firm's site / a PDF; ingest people + portfolio metadata as canonical `.md` files; four-checkpoint cascade with confidence flagging. `context-v/agent-skills/crawl-fetch-ingest/cache/` here holds pages fetched before the skill moved to the pack |
-| `market-capture-analysis` | How big can it get? Revenue and EBITDA at each step of market penetration |
+| `market-capture-analysis` | How big can it get? Size the market from sourced inputs, then show revenue and EBITDA at each step of market share |
 | `timeline-scenario-analysis` | How fast can it get there? Four growth scenarios against that grid |
 | `competitive-analysis` | Classify competitors by stage and by type |
 | `overlay-svg-text` | Brand-typed text overlays (Hack Bold gradient h1, thin sans eyebrow, Poor Story handwriting) on top of generated imagery |
