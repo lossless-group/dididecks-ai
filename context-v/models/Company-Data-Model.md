@@ -322,7 +322,7 @@ wikimedia-svg       — pulled from Wikimedia / SVG-repo search (tier 5)
 google-svg          — Google Custom Search with fileType=svg (tier 6, last resort)
 ```
 
-The full cascade is documented in `context-v/agent-skills/crawl-fetch-ingest/SKILL.md` § "Trademark / wordmark cascade".
+The full cascade is documented in `context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/SKILL.md` § "Trademark / wordmark cascade".
 
 ## Open questions for the collaborator
 
@@ -340,5 +340,5 @@ The full cascade is documented in `context-v/agent-skills/crawl-fetch-ingest/SKI
 
 - [`Person-Data-Model.md`](./Person-Data-Model.md) — the sibling shape that also lives in `data/**/portfolio/`
 - [`Firm-Data-Model.md`](./Firm-Data-Model.md) — the firm container that `firm_slug` references
-- `context-v/agent-skills/crawl-fetch-ingest/schema/company.md` — the upstream skill's schema spec
-- `context-v/agent-skills/crawl-fetch-ingest/SKILL.md` § "Trademark / wordmark cascade" — full asset-strategy taxonomy
+- `context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/schema/company.md` — the upstream skill's schema spec
+- `context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/SKILL.md` § "Trademark / wordmark cascade" — full asset-strategy taxonomy

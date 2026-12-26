@@ -194,5 +194,5 @@ The DB column is useful because the same firm name can play different roles in d
 
 - [`Person-Data-Model.md`](./Person-Data-Model.md) — Person rows FK into Firm via `firm_slug`
 - [`Company-Data-Model.md`](./Company-Data-Model.md) — Company rows FK into Firm via `firm_slug`
-- `context-v/agent-skills/crawl-fetch-ingest/schema/firm.md` — upstream skill's firm schema
-- `context-v/agent-skills/crawl-fetch-ingest/SKILL.md` § "Anchor types — two starting points, same cascade" — full anchor model
+- `context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/schema/firm.md` — upstream skill's firm schema
+- `context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/SKILL.md` § "Anchor types — two starting points, same cascade" — full anchor model

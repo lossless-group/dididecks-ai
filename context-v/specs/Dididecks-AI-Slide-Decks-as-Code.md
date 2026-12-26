@@ -334,7 +334,7 @@ Component sitemap (component-level prior art):
 ### Related skills (already-codified discipline)
 
 - `deck-iteration-workflow` skill (at `lossless-monorepo/context-v/skills/deck-iteration-workflow/`) — the Lossless Group's slide-iteration rhythm aligned with the `calmstorm-decks` patterns.
-- `crawl-fetch-ingest` skill (at `lossless-monorepo/context-v/skills/crawl-fetch-ingest/`) — the workflow for filling in team/portfolio metadata from a firm's site; directly relevant when a Dididecks deck needs to auto-populate from a URL.
+- `crawl-fetch-ingest` skill (at `context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/`) — the workflow for filling in team/portfolio metadata from a firm's site; directly relevant when a Dididecks deck needs to auto-populate from a URL.
 - `chroma-agent-skills` skill (at `lossless-monorepo/context-v/skills/chroma-agent-skills/`) — semantic/vector store discipline; relevant if Dididecks needs cross-deck similarity, scene reuse, or retrieval-augmented authoring.
 - `astro-knots` skill — the conventions, prohibitions, and tech hierarchy any deck site inherits.
 - `generate-consistent-og-images` skill — share-imagery discipline that a deck deployment surface depends on.

@@ -85,7 +85,7 @@ The parent spec, [[Dididecks-AI-Slide-Decks-as-Code]], commits to a *Due Diligen
 - `astro-knots/sites/cilantro-site/` — strong reference for SEO/OG meta + content-collections architecture.
 - `astro-knots/sites/twf_site/` — cleanest LFM integration; `parseContent` polyfills for citation/callout handling.
 - The `chroma-agent-skills` skill at `lossless-monorepo/context-v/skills/chroma-agent-skills/` — semantic retrieval discipline that's relevant when a deck draws from a large internal source corpus.
-- The `crawl-fetch-ingest` skill at `lossless-monorepo/context-v/skills/crawl-fetch-ingest/` — auto-populating citation metadata from a URL.
+- The `crawl-fetch-ingest` skill at `context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/` — auto-populating citation metadata from a URL.
 
 ## Open Questions
 

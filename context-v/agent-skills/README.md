@@ -31,7 +31,7 @@ The DidiDecks skill pack, plus snapshots of other Lossless skills picked for the
 
 [`skill-packs/dididecks/`](./skill-packs/dididecks/) is a submodule of
 [`dididecks-skills-pack`](https://github.com/lossless-group/dididecks-skills-pack), the one
-place these four skills are edited. Commit inside it, push, then bump the
+place these eleven skills are edited. Commit inside it, push, then bump the
 pointer here and in `lossless-agent-skills`. If the folder is empty, run
 `git submodule update --init context-v/agent-skills/skill-packs/dididecks`.
 
@@ -41,6 +41,13 @@ pointer here and in `lossless-agent-skills`. If the folder is empty, run
 | `remake-deck` | **Entry point for the remake pipeline.** `/remake-deck <Company> <client-site> <source-deck>` turns a source deck into N clean-room design variants that play in the Scroll-UI shell. Thin: runs `context-v/plans/Remake-Source-Deck-into-Design-Variants.md` as orchestrator, with a sequential fallback for chats without subagents. Claude Code users in this repo also get it as `.claude/commands/remake-deck.md` with no setup. |
 | `deck-iteration-workflow` | The phased workflow: single-page narrative → individual slides → componentization → features → full deck → advanced interactivity |
 | `slide-target` | Load the full working context for ONE slide (deck/variant/slot) — section file, slot registry, narrative slot, rank status, live URLs, design tokens — and scope work to it. First of the `slide-*` family (target → improve → rank → decompose); the agent-side "context broker" for slide-by-slide iteration. |
+| `convert-images-to-pdf` | Folder of deck screenshots → one small, legible PDF, pages in capture order |
+| `slim-file-sizes` | Shrink founders' decks, PDFs, video and images, one file at a time, checked before the original goes |
+| `crawl-fetch-ingest` | Crawl a firm's site / a PDF; ingest people + portfolio metadata as canonical `.md` files; four-checkpoint cascade with confidence flagging. `context-v/agent-skills/crawl-fetch-ingest/cache/` here holds pages fetched before the skill moved to the pack |
+| `market-capture-analysis` | How big can it get? Revenue and EBITDA at each step of market penetration |
+| `timeline-scenario-analysis` | How fast can it get there? Four growth scenarios against that grid |
+| `competitive-analysis` | Classify competitors by stage and by type |
+| `overlay-svg-text` | Brand-typed text overlays (Hack Bold gradient h1, thin sans eyebrow, Poor Story handwriting) on top of generated imagery |
 
 ### Design system (snapshots)
 
@@ -53,9 +60,7 @@ pointer here and in `lossless-agent-skills`. If the folder is empty, run
 
 | Skill | What it does |
 |---|---|
-| `crawl-fetch-ingest` | Crawl a firm's site / a PDF; ingest people + portfolio metadata as canonical `.md` files; four-checkpoint cascade with confidence flagging |
 | `generate-consistent-og-images` | Ideogram v3 recipe for share imagery; pulls locked tokens from `DESIGN.md`; WhatsApp/iMessage as primary unfurl surface |
-| `overlay-svg-text` | Brand-typed text overlays (Hack Bold gradient h1, thin sans eyebrow, Poor Story handwriting) on top of generated imagery |
 
 ### Splash + content
 

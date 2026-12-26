@@ -140,7 +140,7 @@ status: complete                     # NOTE: `complete` not `resolved`
 | `portco-ceo` | humain | CEO of a portfolio company |
 | `external` | (latent) | Catch-all when no clearer category fits |
 
-The full enum lives in `~/.claude/skills/crawl-fetch-ingest/schema/person.md` (also copied to `context-v/agent-skills/crawl-fetch-ingest/schema/person.md`). The shell's `/data-assets/people` route doesn't enforce the enum — it just renders the value verbatim — so the column should be a string, not a strict enum, in the DB.
+The full enum lives in `~/.claude/skills/crawl-fetch-ingest/schema/person.md` (also copied to `context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/schema/person.md`). The shell's `/data-assets/people` route doesn't enforce the enum — it just renders the value verbatim — so the column should be a string, not a strict enum, in the DB.
 
 ## Per-client variations (and why)
 
@@ -273,4 +273,4 @@ model Person {
 - [`Company-Data-Model.md`](./Company-Data-Model.md) — the sibling shape that also lives in `data/**/portfolio/`
 - [`Firm-Data-Model.md`](./Firm-Data-Model.md) — the firm container that `firm_slug` references
 - [`Brand-Assets-and-Discovery-Globs`](./Company-Data-Model.md#brand-assets-and-discovery-globs) — colocated headshot + logo naming
-- `context-v/agent-skills/crawl-fetch-ingest/schema/person.md` — the upstream skill's schema spec (authoritative for `role_class` enum)
+- `context-v/agent-skills/skill-packs/dididecks/skills/crawl-fetch-ingest/schema/person.md` — the upstream skill's schema spec (authoritative for `role_class` enum)

@@ -90,8 +90,8 @@ Load these skills here: `deck-iteration-workflow`, `remake-deck`,
 `git-conventions`, `maintain-splash-pages` (under `splash/`).
 
 The first three are the **DidiDecks skill pack**, a submodule at
-`context-v/agent-skills/skill-packs/dididecks/`, with `slide-target`. Edit them
-only there: commit in the pack, push, then bump the pointer here and in
+`context-v/agent-skills/skill-packs/dididecks/`, with `slide-target` and seven
+for source files, research and market analysis. Edit them only there: commit in the pack, push, then bump the pointer here and in
 `lossless-agent-skills`.
 
 The rest of `context-v/agent-skills/` is a checked-in **snapshot** for
