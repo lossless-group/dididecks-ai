@@ -94,7 +94,7 @@
 │   │   ├── astro-knots
 │   │   ├── changelog-conventions
 │   │   ├── context-vigilance
-│   │   ├── crawl-fetch-ingest
+│   │   ├── crawl-fetch-ingest   # fetched pages only; the skill is in skill-packs/dididecks
 │   │   ├── deck-iteration-workflow
 │   │   ├── generate-consistent-og-images
 │   │   ├── git-conventions
@@ -102,7 +102,6 @@
 │   │   ├── maintain-design-md
 │   │   ├── maintain-splash-pages
 │   │   ├── open-graph-share-seo-geo
-│   │   ├── overlay-svg-text
 │   │   ├── pseudomonorepos
 │   │   ├── search-lossless-corpus
 │   │   ├── study-repos-first
